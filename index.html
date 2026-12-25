@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>image -Gallery</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <header>
+        <h1>Creative image Gallery </h1>
+        <!-- Bonus:category filter buttous -->
+         <div class="filter buttous">
+            <button class="filter-btn active " data-filter ="all">All</button>
+            <button class="filter-btn " data-filter ="nature">Nature</button>
+            <button class="filter-btn " data-filter ="tech">Tech</button>
+            <button class="filter-btn " data-filter ="architecture">Architecture</button>
+         </div>
+    </header>
+
+    <!-- image Grid -->
+     <main class="gallery">
+        <div class="gallery-item" data-category="nature">
+            <img src="image/images (1).jfif" alt="Nature 1">
+        </div>
+        <div class="gallery-item" data-category="tech">
+            <img src="image/images (2).jfif" alt="Tech 1">
+        </div>
+        <div class="gallery-item" data-category="architecture">
+            <img src="image/images (3).jfif" alt="Architecture 1">
+        </div>
+
+        <div class="gallery-item" data-category="nature" >
+            <img src="image/images (4).jfif" alt="Nature 2">
+        </div>
+        <div class="gallery-item" data-category="tech">
+            <img src="image/images (5).jfif" alt="Tech 2">
+        </div>
+        <div class="gallery-item" data-category="architecture">
+            <img src="image/images (6).jfif" alt="Architecture 2">
+        </div>
+     </main>
+
+     <!-- light box model -->
+      <div id="lightbox" class="lightbox">
+      <span class="close">&times</span>
+      <button class="prev"> #&10094</button>
+      <img class="lightbox img" id="lightbox-img" src="" alt="expanded view">
+      <button class="next">#&10095</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

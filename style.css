@@ -1,0 +1,115 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI',sans-serif;
+}
+body{
+    background-color: #f4f4f9;
+    padding: 20PX;
+}
+header{
+    text-align: center;
+    margin: 30PX;
+}
+h1{
+    margin: bottom 15PX; ;
+    color: #333;
+}
+/* filter button */
+.filteributtons{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.filter-btn{
+    padding:  8px 18px;
+    border: none;
+    background: #ddd;
+    cursor: pointer;
+    border-radius: 20px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+.filter-btn.active, .filter-btn:hover{
+    background: #333;
+    color: #fff;
+}
+/*responsive css grid*/
+.gallery{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: auto;
+
+}
+.gallery-item{
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgb(0 0 0 / 0.1);
+    cursor: pointer;
+}
+.gallery-item.hide{
+    display: none;
+}
+/*hover &smooth transition*/
+.gallery-item img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease, filter 0.4s ease;
+
+}
+.gallery-item:hover img{
+    transform: scale(1.08);
+    filter: brightness(85%);
+}
+/*lightbox style*/
+.lightbox{
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgb(0 0 0 / 0.9);
+    justify-content: center;
+    align-items: center;
+}
+
+.lightbox-img{
+    max-width: 85%;
+    max-height: 80%;
+    border-radius: 0px;
+    animation: fadeIn 0.3s ease;
+}
+@keyframes fadeIn{
+    from{ opacity: 0; transform: scale(0.95);}
+    to{opacity: 1; transform: scale(1); }
+}
+.close{
+    position: absolute;
+    top: 20px;right: 35px;
+    color: #fff;
+    font-size: 40px;
+    cursor: pointer;
+}
+.prev, .next{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgb(255 255 255 / 0.2);
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 24px;
+    cursor: pointer;
+    border-radius: 5px; 
+    transform:0.3s;
+
+}
+.prev:hover, .next:hover {background: rgb(255 255 255 / 0.5);}
+.prev{left: 20PX;}
+.next{right: 20PX;}
